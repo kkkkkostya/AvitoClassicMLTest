@@ -1,0 +1,16 @@
+stage,method,ndcg_day4,ndcg_platform,submission,uses_future_impressions,sha256
+baseline,pctr,0.26356362,0.26170417,pctr-top10.txt,0,c3366751d52a8fdd1f38e6593c1a1953cfe1c130cfd522fb7bcbc69dbb3e00b8
+baseline,basic,0.25615746,,,0,
+baseline,full,0.27531761,0.27655507,lambdarank-top10.txt,0,831bf65f6eb9b2dd5d1d05123675f8007291c854c43218f9285107f93bf19080
+tabular,personal,0.28114220,,,0,
+tabular,text,0.30061313,,,0,
+tabular,cat,0.30089514,,,0,
+tabular,earlier,0.30093057,,earlier-top10.txt,0,615e865d68c70c6dc118886593c731295da275e15162b3bc18bbb5d64beaabc6
+tabular,dynamic_mix,0.35833439,0.31836529,tabular-top10.txt,1,5be8643f9d4a826162ff96dcc63f889e3029d312300a67f69d67eeadec5c382a
+strict,earlier,0.29842110,,,0,
+strict,bm25,0.29985588,,,0,
+strict,combined,0.30120124,,,0,
+strict,dense_net,0.30302987,0.29935706,strict-top10.txt,0,813baa15b99e13ab1aba2326e17c14ea8a6d938644070e995786e9dbd4364ca6
+strict,without_bert,0.30354800,0.29923544,lexical-top10.txt,0,f33ce249f1cdf8f95cd9cfa876d43437586612e697d24626cb5fa2863bcb053f
+contrastive,all_cos_0.025,0.30389333,0.29936460,contrastive-top10.txt,0,49b19cee0fc72a0cbd4a172b1e9c78eeeb7f7ea412c608c93e149c7d812a4f3b
+contrastive,pctr_hard_cos_0.025,0.30351848,0.29933230,hard-negatives-top10.txt,0,8d71e75c11589d8c5d91af4428508ae598123e4820661158d65bdd5dfc3620fe

@@ -1,0 +1,7 @@
+{
+  "name": "dynamic_mix",
+  "components": {
+    "dynamic": 0.5,
+    "dynamic_soft": 0.5
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "dense_net",
+  "members": {
+    "neighbors": 0.35,
+    "neighbors_soft": 0.35,
+    "network": 0.3
+  }
+}

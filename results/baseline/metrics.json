@@ -1,0 +1,46 @@
+{
+  "best": {
+    "stage": "full",
+    "rounds": 160,
+    "ndcg": 0.2753176110779502
+  },
+  "validation_day": 4,
+  "validation_searches": 6397,
+  "experiments": [
+    {
+      "stage": "pctr",
+      "rounds": 0,
+      "ndcg": 0.2635636164993221
+    },
+    {
+      "stage": "basic",
+      "rounds": 40,
+      "ndcg": 0.2519242660427551
+    },
+    {
+      "stage": "basic",
+      "rounds": 80,
+      "ndcg": 0.253035890433807
+    },
+    {
+      "stage": "basic",
+      "rounds": 160,
+      "ndcg": 0.2561574574798278
+    },
+    {
+      "stage": "full",
+      "rounds": 40,
+      "ndcg": 0.2752307855737624
+    },
+    {
+      "stage": "full",
+      "rounds": 80,
+      "ndcg": 0.27511117310995215
+    },
+    {
+      "stage": "full",
+      "rounds": 160,
+      "ndcg": 0.2753176110779502
+    }
+  ]
+}

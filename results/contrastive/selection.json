@@ -1,0 +1,7 @@
+{
+  "mode": "all",
+  "method": "all_cos_0.025",
+  "kind": "cos",
+  "weight": 0.025,
+  "baseline": "dense_net"
+}
